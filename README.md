@@ -31,3 +31,7 @@ For keyboard software, start with [firmware development](docs/firmware-developme
 PCB and schematic work uses the EasyEDA MCP / `easyeda-api` skill workflow. See [PCB development with EasyEDA](docs/pcb-development.md) for connection setup, editing practices, verification, and export steps.
 
 Chat with contributors in Japanese. Write documentation, code, code comments, issues, and pull requests in English, as specified in [AGENTS.md](AGENTS.md).
+
+## License
+
+Copyright 2026 Kanata the Kid Creator. Licensed under the [Apache License, Version 2.0](LICENSE).
