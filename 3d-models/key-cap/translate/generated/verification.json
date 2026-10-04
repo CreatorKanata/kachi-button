@@ -1,0 +1,77 @@
+[
+  {
+    "name": "KachiButton-Legend-Intro-4-3-2-1mm",
+    "size_mm": [
+      19.000010197327825,
+      7.123125432832229,
+      4.0
+    ],
+    "body_count": 1,
+    "lumps": 1,
+    "solid": true,
+    "volume_mm3": 229.1408972969591,
+    "top_area_mm2_by_height": {
+      "1": 28.92366008004743,
+      "2": 13.127262573986679,
+      "3": 34.25648083358638,
+      "4": 17.798293915554325
+    },
+    "unhealthy_features": [],
+    "folder": "keycap-translate",
+    "file_id": "urn:adsk.wipprod:dm.lineage:jeYK_WkuQky5z3Or8LsMkA",
+    "region_heights_mm": {
+      "Intro region 2 H4": 4.0,
+      "Intro region 0 H3": 3.0000000000000004,
+      "Intro region 3 H2": 2.0,
+      "Intro region 1 H1": 1.0,
+      "Join Intro across internal artwork seam": 2.0,
+      "Close 0.1 mm internal point-contact region for manifold mesh": 2.0
+    }
+  },
+  {
+    "name": "KachiButton-Legend-JA-3-2mm",
+    "size_mm": [
+      16.959599113715317,
+      11.499998329107617,
+      3.0000000000000004
+    ],
+    "body_count": 1,
+    "lumps": 1,
+    "solid": true,
+    "volume_mm3": 347.37700115230626,
+    "top_area_mm2_by_height": {
+      "2": 60.52066066348905,
+      "3": 75.44536267383728
+    },
+    "unhealthy_features": [],
+    "folder": "keycap-translate",
+    "file_id": "urn:adsk.wipprod:dm.lineage:oM-mCic7QnKRFvJlp8Mq3w",
+    "region_heights_mm": {
+      "JA region 1 H2": 2.0,
+      "JA region 0 H3": 3.0000000000000004
+    }
+  },
+  {
+    "name": "KachiButton-Legend-EN-3-2mm",
+    "size_mm": [
+      16.879672868835257,
+      11.499996734143046,
+      3.0000000000000004
+    ],
+    "body_count": 1,
+    "lumps": 1,
+    "solid": true,
+    "volume_mm3": 392.72591973540153,
+    "top_area_mm2_by_height": {
+      "2": 80.41025986107041,
+      "3": 77.30335659783152
+    },
+    "unhealthy_features": [],
+    "folder": "keycap-translate",
+    "file_id": "urn:adsk.wipprod:dm.lineage:eleY-B5xRnKoV5JOHXKdMQ",
+    "region_heights_mm": {
+      "EN region 1 H3": 3.0000000000000004,
+      "EN region 0 H2": 2.0
+    }
+  }
+]

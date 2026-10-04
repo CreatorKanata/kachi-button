@@ -1,0 +1,26 @@
+[
+  {
+    "legend": "Intro",
+    "watertight": true,
+    "connected_meshes": 1,
+    "triangles": 30942,
+    "keycap_top_clearance_mm": 0.9832967999999997,
+    "height_mapping_verified": true
+  },
+  {
+    "legend": "JA",
+    "watertight": true,
+    "connected_meshes": 1,
+    "triangles": 13824,
+    "keycap_top_clearance_mm": 1.2332993299999995,
+    "height_mapping_verified": true
+  },
+  {
+    "legend": "EN",
+    "watertight": true,
+    "connected_meshes": 1,
+    "triangles": 12362,
+    "keycap_top_clearance_mm": 1.2332983299999993,
+    "height_mapping_verified": true
+  }
+]

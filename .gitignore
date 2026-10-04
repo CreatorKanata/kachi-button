@@ -1,2 +1,5 @@
 # Keep preliminary concept documents local.
 /docs/concept/
+
+# macOS
+.DS_Store
